@@ -1,0 +1,37 @@
+# Auto-normalize line endings for all text files
+* text=auto eol=lf
+
+# Force Windows batch and PowerShell scripts to use CRLF
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+
+# Force shell scripts to use LF (for Linux/macOS compatibility)
+*.sh text eol=lf
+
+# Flutter & Dart files - always LF
+*.dart text eol=lf
+*.yaml text eol=lf
+
+# Android & Gradle files
+*.gradle text eol=lf
+*.gradlew text eol=lf
+*.properties text eol=lf
+*.kt text eol=lf
+*.java text eol=lf
+
+# iOS files
+*.plist text eol=lf
+*.xcodeproj text eol=lf
+
+# Prevent binary files from being modified
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.wav binary
+*.mp3 binary
+*.mp4 binary
+*.zip binary
+*.jar binary

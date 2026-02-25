@@ -1,0 +1,52 @@
+name: suraksha_app
+description: "A safety app with live tracking, SOS alerts, and emergency tools."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # 🌍 Location and Permissions
+  geolocator: ^14.0.2
+  permission_handler: ^12.0.1
+
+  # 📱 Storage and Shared Preferences
+  shared_preferences: ^2.5.3
+  path_provider: ^2.1.4
+
+  # 🔗 Communication and Connectivity
+  url_launcher: ^6.3.2
+  connectivity_plus: ^7.0.0
+  cupertino_icons: ^1.0.8
+
+  # 🔊 Sound Alerts
+  audioplayers: ^6.5.1
+
+  # 🗺️ Google Maps
+  google_maps_flutter: ^2.14.0
+
+  # 🧠 Firebase (Core, Firestore, Storage)
+  firebase_core: ^4.2.1
+  cloud_firestore: ^6.1.0
+  firebase_storage: ^13.0.4
+
+  # 🎤 Audio Recording
+  record: ^6.1.2
+
+  # ⚙️ Background Service
+  flutter_foreground_task: ^9.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  build_runner: ^2.4.13
+
+flutter:
+  assets:
+    - assets/70938__guitarguy1985__police2.wav
+

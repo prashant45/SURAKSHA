@@ -1,0 +1,26 @@
+# Flutter/Dart/Pub related
+flutter/ephemeral
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+
+# Flutter build output
+build/
+android/app/build/
+ios/Pods/
+ios/Runner.xcworkspace/
+windows/
+linux/
+macos/
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+
+# Generated files
+*.log
+*.tmp
+*.lock
+*.dex
